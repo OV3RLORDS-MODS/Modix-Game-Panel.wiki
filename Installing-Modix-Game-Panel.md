@@ -1,0 +1,1 @@
+View here to find out how to install Modix Game Panel to your system: http://45.10.161.92:5050/installation
